@@ -1,0 +1,37 @@
+pipeline {
+    agent any
+
+    parameters {
+        choice(
+            name: 'Choice_ENV',
+            choices: ['dev-branch','main','stage'],
+            description: 'Deployment Environment Branches'
+        )
+    }
+
+    stages {
+
+        stage('CleanUP') {
+            steps {
+                cleanWs()
+            }
+        }
+		
+        stage('Git Clone with variables') {
+            steps {
+                
+                git branch: "${params.Choice_ENV}",
+                url: 'https://github.com/tawsdevops-oss/git-code.git'
+            }
+        }
+
+        stage('Build Job') {
+            steps {
+
+                bat """ npm install """
+            }
+        }
+
+
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "git-teaching-tool",
+  "version": "1.0.0",
+  "description": "Interactive Git Masterclass Teaching Tool",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "Chanakya Reddy",
+  "license": "ISC"
+}

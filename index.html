@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Masterclass | interactive Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header>
+        <div class="logo">
+            <span class="git-icon">🌿</span>
+            <h1>Git Masterclass</h1>
+        </div>
+        <nav>
+            <a href="#basics" class="active">Basics</a>
+            <a href="#commands">Commands</a>
+            <a href="#visualize">Visualize</a>
+            <a href="#live-demo" class="cta">Live Action</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero glass">
+            <div class="hero-content">
+                <span class="badge">AWS/DevOps Optimized</span>
+                <h2>Master Git Like a Pro 🚀</h2>
+                <p>Learn the secrets of version control through interactive "Live Action" flow and stunning visual
+                    explanations.</p>
+            </div>
+        </section>
+
+        <!-- Command Explainer Section -->
+        <section id="commands" class="commands-grid">
+            <div class="card glass interactive-card" onclick="showExplanation('init')">
+                <div class="card-icon">🏗️</div>
+                <h3>git init</h3>
+                <p>Starting your journey! Initializes a new repository.</p>
+                <div class="tag">Prep</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('add')">
+                <div class="card-icon">🛒</div>
+                <h3>git add</h3>
+                <p>Preparing for commit. Puts files in the staging area.</p>
+                <div class="tag">Stage</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('commit')">
+                <div class="card-icon">📸</div>
+                <h3>git commit</h3>
+                <p>The snapshot. Saves a permanent version locally.</p>
+                <div class="tag">Save</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('push')">
+                <div class="card-icon">☁️</div>
+                <h3>git push</h3>
+                <p>Going remote. Sends local data to GitHub/AWS.</p>
+                <div class="tag">Cloud</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('branch')">
+                <div class="card-icon">🌿</div>
+                <h3>git branch</h3>
+                <p>Parallel worlds. Create separate paths for features.</p>
+                <div class="tag">Workflow</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('checkout')">
+                <div class="card-icon">🏃</div>
+                <h3>git checkout</h3>
+                <p>Time travel. Switch between your branches.</p>
+                <div class="tag">Navigate</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('merge')">
+                <div class="card-icon">🤝</div>
+                <h3>git merge</h3>
+                <p>Teamwork. Combine your branch changes back.</p>
+                <div class="tag">Integrate</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('pull')">
+                <div class="card-icon">📥</div>
+                <h3>git pull</h3>
+                <p>Syncing up. Get the latest code from GitHub.</p>
+                <div class="tag">Sync</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('clone')">
+                <div class="card-icon">👥</div>
+                <h3>git clone</h3>
+                <p>Copy cat. Download a repository to your PC.</p>
+                <div class="tag">Download</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('log')">
+                <div class="card-icon">📜</div>
+                <h3>git log</h3>
+                <p>History book. See all your previous commits.</p>
+                <div class="tag">History</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('diff')">
+                <div class="card-icon">🔍</div>
+                <h3>git diff</h3>
+                <p>Spot the change. See what's different in your code.</p>
+                <div class="tag">Compare</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('reset')">
+                <div class="card-icon">⏪</div>
+                <h3>git reset</h3>
+                <p>Undo button. Go back to a previous state.</p>
+                <div class="tag">Undo</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('status')">
+                <div class="card-icon">📊</div>
+                <h3>git status</h3>
+                <p>The checkpoint. See what's modified or staged.</p>
+                <div class="tag">Monitor</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('revert')">
+                <div class="card-icon">🔄</div>
+                <h3>git revert</h3>
+                <p>Safety net. Undo a commit with a new one.</p>
+                <div class="tag">Revert</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('rebase')">
+                <div class="card-icon">⚡</div>
+                <h3>git rebase</h3>
+                <p>Clean history. Move your branch base forward.</p>
+                <div class="tag">Advanced</div>
+            </div>
+            <div class="card glass interactive-card" onclick="showExplanation('stash')">
+                <div class="card-icon">🥡</div>
+                <h3>git stash</h3>
+                <p>Dirty work. Save changes without committing.</p>
+                <div class="tag">Utility</div>
+            </div>
+        </section>
+
+        <!-- Live Visualizer Section -->
+        <section id="visualize" class="visualizer glass">
+            <div class="viz-header">
+                <h2>Interactive "Live Action" Visualizer</h2>
+                <div class="branch-status" id="branch-status">Branch: <b>master</b></div>
+            </div>
+
+            <div class="terminal-view glass">
+                <div class="terminal-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                    <span>AWS DevOps Terminal</span>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <p class="term-line">Welcome to Git Bash. Type a command to start.</p>
+                </div>
+            </div>
+
+            <div class="stage-container">
+                <div class="stage" id="working-dir">
+                    <div class="stage-label">Working Directory</div>
+                    <div class="icon-box">💻</div>
+                    <div class="files" id="files-dir"></div>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="stage" id="staging-area">
+                    <div class="stage-label">Staging Area</div>
+                    <div class="icon-box">📦</div>
+                    <div class="files" id="files-stage"></div>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="stage" id="local-repo">
+                    <div class="stage-label">Local Repo</div>
+                    <div class="icon-box">🗄️</div>
+                    <div class="files" id="files-repo"></div>
+                    <div id="branch-tag" class="branch-tag">branch: master</div>
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="stage" id="remote-repo">
+                    <div class="stage-label">GitHub Cloud</div>
+                    <div class="icon-box">☁️</div>
+                    <div class="files" id="files-remote"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="control-group">
+                    <span class="ctrl-label">Basic Flow</span>
+                    <button onclick="simulateAdd()">$ git add .</button>
+                    <button onclick="simulateCommit()">$ git commit -m "..."</button>
+                    <button onclick="simulatePush()">$ git push</button>
+                    <button onclick="simulateStatus()" class="btn-cyan">$ git status</button>
+                </div>
+                <div class="control-group">
+                    <span class="ctrl-label">Advanced Flow</span>
+                    <button onclick="simulateBranch()" class="btn-alt">$ git branch dev</button>
+                    <button onclick="simulateCheckout()" class="btn-alt">$ git checkout dev</button>
+                    <button onclick="simulateMerge()" class="btn-alt">$ git merge dev</button>
+                    <button onclick="simulatePull()" class="btn-alt">$ git pull</button>
+                </div>
+                <div class="control-group">
+                    <span class="ctrl-label">History & Debug</span>
+                    <button onclick="simulateLog()" class="btn-cyan">$ git log</button>
+                    <button onclick="simulateLogOneline()" class="btn-cyan">$ git log --oneline</button>
+                    <button onclick="simulateDiff()" class="btn-cyan">$ git diff</button>
+                </div>
+                <div class="control-group">
+                    <span class="ctrl-label">Undo & Reset</span>
+                    <button onclick="simulateResetSoft()" class="btn-warn">$ git reset --soft</button>
+                    <button onclick="simulateResetHard()" class="btn-warn">$ git reset --hard</button>
+                    <button onclick="simulateRevert()" class="btn-warn">$ git revert</button>
+                </div>
+                <div class="control-group">
+                    <button onclick="resetSimulation()" class="btn-reset">Reset Workspace</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Explanation Panel -->
+        <div id="explanation-modal" class="modal glass hidden">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+        <!-- Mastery Quiz Section -->
+        <section id="quiz" class="quiz-section glass">
+            <div class="quiz-header">
+                <span class="badge">Interview Prep</span>
+                <h2>Git Mastery Quiz 🧠</h2>
+                <p>Test your knowledge with 15 real-world DevOps interview questions.</p>
+            </div>
+
+            <div id="quiz-container" class="quiz-card glass">
+                <div id="question-header">
+                    <span id="question-number">Question 1/15</span>
+                    <h3 id="question-text">Loading question...</h3>
+                </div>
+                <div id="options-container">
+                    <!-- Options buttons will be injected here -->
+                </div>
+                <div id="explanation-container" class="explanation-box hidden">
+                    <p id="explanation-text"></p>
+                    <button id="next-btn" onclick="nextQuestion()">Next Question →</button>
+                </div>
+            </div>
+
+            <div id="quiz-results" class="hidden">
+                <h3>Quiz Complete! 🎉</h3>
+                <p id="score-text"></p>
+                <button onclick="restartQuiz()">Restart Quiz</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass">
+        <p>&copy; 2026 AWS Class | Git Teaching Series by <strong>Chanakya Reddy</strong> | Version 1.0</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
